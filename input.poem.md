@@ -1,1 +1,1 @@
-      focus_input <input>
+    focus_input <input>
