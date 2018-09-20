@@ -1,4 +1,4 @@
-    screen (mut i32) (i32.const 0))
+    screen
 
     set_blending_mode <mode>
     create_image <width> <height>
