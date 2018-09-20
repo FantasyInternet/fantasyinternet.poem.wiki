@@ -1,6 +1,7 @@
 Setup
 -----
-    $ npm i poetry-compiler fantasyinternet.poem
+    $ npm init
+    $ npm i -D poetry-compiler fantasyinternet.poem
 
 Code
 ----
