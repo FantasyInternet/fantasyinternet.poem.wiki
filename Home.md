@@ -13,9 +13,9 @@ File `boot.poem` :
       set_display_mode 0 80 20
       print "Hello Fantasy Internet!"
 
-[See more examples](./Examples)
+[See more code examples](./Examples)
 
 Compile
 -------
     $ npx poetry boot.poem -b boot.wasm
-
+    $ [/path/to/]cyberterminal .
