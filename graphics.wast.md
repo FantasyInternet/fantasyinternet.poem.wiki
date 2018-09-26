@@ -1,7 +1,8 @@
     screen
     font
 
-    set_blending_mode <mode>
+    set_blending_mode <mode>    ~ 0=replace, 1=alpha blend, 2=alpha lock
+    set_opacity <0-255>
     create_image <width> <height>
     rgb <red> <green> <blue> [<alpha>]
     pset [<image>] <x> <y> <color>
