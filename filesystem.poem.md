@@ -5,9 +5,9 @@
     head <path> <#callback>
     post <path> <data> <#callback>
 
-## Examples
+# Examples
 
-# Print source code
+## Print source code
 
     include "fantasyinternet.poem/display.poem"
     include "fantasyinternet.poem/filesystem.poem"
