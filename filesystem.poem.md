@@ -5,10 +5,20 @@
     head <path> <#callback>
     post <path> <data> <#callback>
 
-Example callback:
+## Examples
 
-    func read_cb success data req_id
+# Print source code
+
+    include "fantasyinternet.poem/display.poem"
+    include "fantasyinternet.poem/filesystem.poem"
+
+    export "init" init
+      set_display_mode 0 80 20
+      read "./boot.poem" #callback
+
+    func callback success data req_id
       if success
-        print data
+        println data
       else
-        print "Error reading file!"
+        println "Error reading file!"
+

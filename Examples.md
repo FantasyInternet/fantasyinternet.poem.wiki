@@ -1,20 +1,3 @@
-## Display an image file
-
-    include "fantasyinternet.poem/display.poem"
-    include "fantasyinternet.poem/filesystem.poem"
-    include "fantasyinternet.poem/read_image.poem"
-
-    export "init" init
-      read_image "./image.png" #show_image
-
-    func show_image success image req_id
-      if success
-        set_display_mode 1 image:width image:height
-        display_memory image
-      else
-        set_display_mode 0 80 20
-        print "Error reading file 'image.png'!"
-
 ## Bouncing ball
 
     include "fantasyinternet.poem/display.poem"
