@@ -1,5 +1,6 @@
 Setup
 -----
+
  - Download [Node.js](https://nodejs.org/)
 
     $ mkdir my_project && cd my_project
