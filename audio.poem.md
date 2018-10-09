@@ -1,4 +1,6 @@
     start_tone <channel> <frequency> <volume> <type>
+    ramp_frequency <channel> <frequency> <duration>
+    ramp_volume <channel> <volume> <duration>
     stop_tone <channel>
     semitone <tone>
 
