@@ -3,11 +3,11 @@ Getting started
 
 What you need
 -------------
-In order to make games and apps with fantasyinternet.poem, you need to have the following software downloaded and installed:
+In order to make games and apps with [Poetry](https://github.com/FantasyInternet/poetry) and the fantasyinternet.poem library, you need to have the following software downloaded and installed first:
 
  - [CyberTerminal](https://github.com/FantasyInternet/cyberterminal) to test and run your apps in.
  - [Node.js](https://nodejs.org/en/) to run the compiler and other tools with.
- - A code editor! Any good text-editor will do, but I recommend [Visual Studio Code](https://code.visualstudio.com/), since a [Poetry extension](https://marketplace.visualstudio.com/items?itemName=poeticAndroid.vscode-poetry) is available for it.
+ - [Visual Studio Code](https://code.visualstudio.com/). Any good code-editor will do, but I recommend VS Code, since a [Poetry extension](https://marketplace.visualstudio.com/items?itemName=poeticAndroid.vscode-poetry) is available for it.
 
 Creating a new project
 ----------------------
@@ -15,9 +15,9 @@ Creating a new project
  2. Open a new folder (*File &rarr; Open Folder...*)  
     Create a new folder for your project somewhere and open it.
  4. The project needs to be initialized and install the Poetry compiler and libraries.  
-    Open the terminal (*View &rarr; Terminal*) In the terminal type:  
+    Open the command terminal (*View &rarr; Terminal*) In the command prompt type:  
     `npm init -y && npm i -D poetry-compiler fantasyinternet.poem`
- 5. Create a new file called `boot.poem`. (Click on *New file* at the top of the explorer panel to the left.)
+ 5. Create a new file and save it as `boot.poem`. (*File &rarr; New File*, then *File &rarr; Save* and enter `boot.poem`)
 
 
 Workflow
@@ -39,7 +39,7 @@ The boot file is the entrypoint of any fantasy internet app, so this is where yo
 Remember to save. 😉
 
 ### Compile
-Before the app can be run, it needs to be compiled into WebAssembly. This is done by entering the following command into the terminal:
+Before the app can be run, it needs to be compiled into WebAssembly. This is done by entering the following command in the command prompt:
 
     $ npx poetry boot.poem -b boot.wasm
 
@@ -48,17 +48,17 @@ Running the app can be done it a couple of ways. If you know where the CyberTerm
 
     $ [/path/to/]cyberterminal .
 
-You can also launch CyberTerminal the same way you launch any other app and then enter in the full path to your project folder.
+You can also launch CyberTerminal the same way you launch any other app and then enter in the full path to your project folder when prompted for an address to connect to. Just make sure the path ends with a trailing slash `/`.
 
 If you run your app with the above code, it should read `Hello Fantasy Internet!` in the CyberTerminal window.
 
 ### Repeat
-You can change the greeting in the example by editing the last line in the code. Change it to anything you want. 🙂
+You can change the greeting in the example by editing the last line in the code. Change it to anything you want. 😺
 
 Make changes to `boot.poem`, save, compile and run again.
 
-To learn more, take a look at the other pages in the sidebar.
+To see more examples, take a look at the other wiki pages up in the sidebar. ➚
 
-Also be sure to check out the [Poetry documentation](https://github.com/FantasyInternet/poetry/wiki).
+Also be sure to check out the [Poetry documentation](https://github.com/FantasyInternet/poetry/wiki) for how the Poetry programming language works.
 
 Have fun! 😃
